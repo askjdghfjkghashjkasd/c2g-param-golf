@@ -1,0 +1,40 @@
+{
+  "tag": "SMOKE",
+  "config": {
+    "tag": "SMOKE",
+    "ctx": 8,
+    "d": 8,
+    "hidden": 64,
+    "steps": 200,
+    "batch": 128,
+    "lr": 0.01,
+    "dropout": 0.0,
+    "wd": 0.0,
+    "schedule": "const",
+    "seed": 1337,
+    "tie": false
+  },
+  "n_params": 8905,
+  "vocab": 65,
+  "val_loss": 2.418,
+  "val_bpc": 3.4884,
+  "train_bpc_eval": 3.6461,
+  "gap_bpc": -0.1577,
+  "wall_seconds": 0.26,
+  "steps_per_second": 777.03,
+  "curve": [
+    {
+      "step": 0,
+      "train_bpc": 6.0437
+    },
+    {
+      "step": 100,
+      "train_bpc": 3.9489
+    },
+    {
+      "step": 199,
+      "train_bpc": 3.8617
+    }
+  ],
+  "command": "python src/train.py --ctx 8 --d 8 --hidden 64 --steps 200 --batch 128 --lr 0.01 --dropout 0.0 --wd 0.0 --schedule const --seed 1337 --tie False --tag SMOKE"
+}

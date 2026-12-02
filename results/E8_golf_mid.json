@@ -1,0 +1,192 @@
+{
+  "tag": "E8_golf_mid",
+  "config": {
+    "ctx": 16,
+    "d": 16,
+    "hidden": 16,
+    "steps": 4000,
+    "batch": 128,
+    "lr": 0.01,
+    "dropout": 0.1,
+    "wd": 0.0001,
+    "schedule": "const",
+    "seed": 1337,
+    "tie": true,
+    "tag": "E8_golf_mid"
+  },
+  "n_params": 5217,
+  "vocab": 65,
+  "val_loss": 7.3361,
+  "val_bpc": 10.5838,
+  "train_bpc_eval": 10.1748,
+  "gap_bpc": 0.409,
+  "wall_seconds": 6.87,
+  "steps_per_second": 581.97,
+  "curve": [
+    {
+      "step": 0,
+      "train_bpc": 6.04
+    },
+    {
+      "step": 100,
+      "train_bpc": 4.3362
+    },
+    {
+      "step": 200,
+      "train_bpc": 4.1523
+    },
+    {
+      "step": 300,
+      "train_bpc": 7.2781
+    },
+    {
+      "step": 400,
+      "train_bpc": 8.5021
+    },
+    {
+      "step": 500,
+      "train_bpc": 9.4496
+    },
+    {
+      "step": 600,
+      "train_bpc": 9.4093
+    },
+    {
+      "step": 700,
+      "train_bpc": 9.5724
+    },
+    {
+      "step": 800,
+      "train_bpc": 9.9812
+    },
+    {
+      "step": 900,
+      "train_bpc": 9.9108
+    },
+    {
+      "step": 1000,
+      "train_bpc": 9.5625
+    },
+    {
+      "step": 1100,
+      "train_bpc": 8.3909
+    },
+    {
+      "step": 1200,
+      "train_bpc": 8.615
+    },
+    {
+      "step": 1300,
+      "train_bpc": 8.5673
+    },
+    {
+      "step": 1400,
+      "train_bpc": 8.413
+    },
+    {
+      "step": 1500,
+      "train_bpc": 10.2417
+    },
+    {
+      "step": 1600,
+      "train_bpc": 11.1356
+    },
+    {
+      "step": 1700,
+      "train_bpc": 10.5652
+    },
+    {
+      "step": 1800,
+      "train_bpc": 10.5236
+    },
+    {
+      "step": 1900,
+      "train_bpc": 11.3136
+    },
+    {
+      "step": 2000,
+      "train_bpc": 8.8817
+    },
+    {
+      "step": 2100,
+      "train_bpc": 10.9256
+    },
+    {
+      "step": 2200,
+      "train_bpc": 11.0772
+    },
+    {
+      "step": 2300,
+      "train_bpc": 9.1393
+    },
+    {
+      "step": 2400,
+      "train_bpc": 10.6598
+    },
+    {
+      "step": 2500,
+      "train_bpc": 9.0801
+    },
+    {
+      "step": 2600,
+      "train_bpc": 10.244
+    },
+    {
+      "step": 2700,
+      "train_bpc": 10.6187
+    },
+    {
+      "step": 2800,
+      "train_bpc": 10.1823
+    },
+    {
+      "step": 2900,
+      "train_bpc": 8.7291
+    },
+    {
+      "step": 3000,
+      "train_bpc": 10.2581
+    },
+    {
+      "step": 3100,
+      "train_bpc": 11.678
+    },
+    {
+      "step": 3200,
+      "train_bpc": 10.7381
+    },
+    {
+      "step": 3300,
+      "train_bpc": 10.7989
+    },
+    {
+      "step": 3400,
+      "train_bpc": 8.813
+    },
+    {
+      "step": 3500,
+      "train_bpc": 10.3848
+    },
+    {
+      "step": 3600,
+      "train_bpc": 12.3424
+    },
+    {
+      "step": 3700,
+      "train_bpc": 12.8083
+    },
+    {
+      "step": 3800,
+      "train_bpc": 13.76
+    },
+    {
+      "step": 3900,
+      "train_bpc": 12.0091
+    },
+    {
+      "step": 3999,
+      "train_bpc": 12.3793
+    }
+  ],
+  "command": "python src/train.py --ctx 16 --d 16 --hidden 16 --steps 4000 --batch 128 --lr 0.01 --dropout 0.1 --wd 0.0001 --schedule const --seed 1337 --tie True --tag E8_golf_mid"
+}

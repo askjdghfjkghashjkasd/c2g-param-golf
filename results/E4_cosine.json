@@ -1,0 +1,192 @@
+{
+  "tag": "E4_cosine",
+  "config": {
+    "ctx": 8,
+    "d": 8,
+    "hidden": 64,
+    "steps": 4000,
+    "batch": 128,
+    "lr": 0.01,
+    "dropout": 0.0,
+    "wd": 0.0,
+    "schedule": "warmup_cosine",
+    "seed": 1337,
+    "tie": false,
+    "tag": "E4_cosine"
+  },
+  "n_params": 8905,
+  "vocab": 65,
+  "val_loss": 2.0133,
+  "val_bpc": 2.9046,
+  "train_bpc_eval": 3.1832,
+  "gap_bpc": -0.2785,
+  "wall_seconds": 6.03,
+  "steps_per_second": 662.99,
+  "curve": [
+    {
+      "step": 0,
+      "train_bpc": 6.0437
+    },
+    {
+      "step": 100,
+      "train_bpc": 4.4461
+    },
+    {
+      "step": 200,
+      "train_bpc": 3.5295
+    },
+    {
+      "step": 300,
+      "train_bpc": 3.654
+    },
+    {
+      "step": 400,
+      "train_bpc": 3.7029
+    },
+    {
+      "step": 500,
+      "train_bpc": 3.4884
+    },
+    {
+      "step": 600,
+      "train_bpc": 3.6583
+    },
+    {
+      "step": 700,
+      "train_bpc": 3.1578
+    },
+    {
+      "step": 800,
+      "train_bpc": 3.4485
+    },
+    {
+      "step": 900,
+      "train_bpc": 3.3238
+    },
+    {
+      "step": 1000,
+      "train_bpc": 3.3481
+    },
+    {
+      "step": 1100,
+      "train_bpc": 3.2172
+    },
+    {
+      "step": 1200,
+      "train_bpc": 3.2903
+    },
+    {
+      "step": 1300,
+      "train_bpc": 3.378
+    },
+    {
+      "step": 1400,
+      "train_bpc": 3.4768
+    },
+    {
+      "step": 1500,
+      "train_bpc": 2.7865
+    },
+    {
+      "step": 1600,
+      "train_bpc": 3.1406
+    },
+    {
+      "step": 1700,
+      "train_bpc": 2.9371
+    },
+    {
+      "step": 1800,
+      "train_bpc": 2.7578
+    },
+    {
+      "step": 1900,
+      "train_bpc": 2.9452
+    },
+    {
+      "step": 2000,
+      "train_bpc": 2.818
+    },
+    {
+      "step": 2100,
+      "train_bpc": 2.6006
+    },
+    {
+      "step": 2200,
+      "train_bpc": 2.9125
+    },
+    {
+      "step": 2300,
+      "train_bpc": 3.0033
+    },
+    {
+      "step": 2400,
+      "train_bpc": 3.0318
+    },
+    {
+      "step": 2500,
+      "train_bpc": 3.0204
+    },
+    {
+      "step": 2600,
+      "train_bpc": 2.8503
+    },
+    {
+      "step": 2700,
+      "train_bpc": 2.67
+    },
+    {
+      "step": 2800,
+      "train_bpc": 3.137
+    },
+    {
+      "step": 2900,
+      "train_bpc": 3.1337
+    },
+    {
+      "step": 3000,
+      "train_bpc": 2.7685
+    },
+    {
+      "step": 3100,
+      "train_bpc": 3.1275
+    },
+    {
+      "step": 3200,
+      "train_bpc": 3.0281
+    },
+    {
+      "step": 3300,
+      "train_bpc": 3.0718
+    },
+    {
+      "step": 3400,
+      "train_bpc": 2.8485
+    },
+    {
+      "step": 3500,
+      "train_bpc": 3.2432
+    },
+    {
+      "step": 3600,
+      "train_bpc": 2.8497
+    },
+    {
+      "step": 3700,
+      "train_bpc": 2.6487
+    },
+    {
+      "step": 3800,
+      "train_bpc": 2.8763
+    },
+    {
+      "step": 3900,
+      "train_bpc": 3.0151
+    },
+    {
+      "step": 3999,
+      "train_bpc": 2.5376
+    }
+  ],
+  "command": "python src/train.py --ctx 8 --d 8 --hidden 64 --steps 4000 --batch 128 --lr 0.01 --dropout 0.0 --wd 0.0 --schedule warmup_cosine --seed 1337 --tie False --tag E4_cosine"
+}

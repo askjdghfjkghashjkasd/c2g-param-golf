@@ -1,0 +1,191 @@
+[
+  {
+    "tag": "E0_baseline",
+    "n_params": 8905,
+    "val_bpc": 3.1317,
+    "gap_bpc": -0.0967,
+    "wall_seconds": 5.69,
+    "config": {
+      "ctx": 8,
+      "d": 8,
+      "hidden": 64,
+      "steps": 4000,
+      "batch": 128,
+      "lr": 0.01,
+      "dropout": 0.0,
+      "wd": 0.0,
+      "schedule": "const",
+      "seed": 1337,
+      "tie": false,
+      "tag": "E0_baseline"
+    }
+  },
+  {
+    "tag": "E1_ctx16",
+    "n_params": 13001,
+    "val_bpc": 3.0325,
+    "gap_bpc": 0.4178,
+    "wall_seconds": 9.23,
+    "config": {
+      "ctx": 16,
+      "d": 8,
+      "hidden": 64,
+      "steps": 4000,
+      "batch": 128,
+      "lr": 0.01,
+      "dropout": 0.0,
+      "wd": 0.0,
+      "schedule": "const",
+      "seed": 1337,
+      "tie": false,
+      "tag": "E1_ctx16"
+    }
+  },
+  {
+    "tag": "E2_hidden128",
+    "n_params": 17225,
+    "val_bpc": 3.1299,
+    "gap_bpc": -0.208,
+    "wall_seconds": 10.73,
+    "config": {
+      "ctx": 8,
+      "d": 8,
+      "hidden": 128,
+      "steps": 4000,
+      "batch": 128,
+      "lr": 0.01,
+      "dropout": 0.0,
+      "wd": 0.0,
+      "schedule": "const",
+      "seed": 1337,
+      "tie": false,
+      "tag": "E2_hidden128"
+    }
+  },
+  {
+    "tag": "E3_dropout_wd",
+    "n_params": 8905,
+    "val_bpc": 4.9519,
+    "gap_bpc": 0.1185,
+    "wall_seconds": 6.39,
+    "config": {
+      "ctx": 8,
+      "d": 8,
+      "hidden": 64,
+      "steps": 4000,
+      "batch": 128,
+      "lr": 0.01,
+      "dropout": 0.1,
+      "wd": 0.0001,
+      "schedule": "const",
+      "seed": 1337,
+      "tie": false,
+      "tag": "E3_dropout_wd"
+    }
+  },
+  {
+    "tag": "E4_cosine",
+    "n_params": 8905,
+    "val_bpc": 2.9046,
+    "gap_bpc": -0.2785,
+    "wall_seconds": 6.03,
+    "config": {
+      "ctx": 8,
+      "d": 8,
+      "hidden": 64,
+      "steps": 4000,
+      "batch": 128,
+      "lr": 0.01,
+      "dropout": 0.0,
+      "wd": 0.0,
+      "schedule": "warmup_cosine",
+      "seed": 1337,
+      "tie": false,
+      "tag": "E4_cosine"
+    }
+  },
+  {
+    "tag": "E5_bigger_batch",
+    "n_params": 8905,
+    "val_bpc": 2.9972,
+    "gap_bpc": -0.1383,
+    "wall_seconds": 12.61,
+    "config": {
+      "ctx": 8,
+      "d": 8,
+      "hidden": 64,
+      "steps": 4000,
+      "batch": 256,
+      "lr": 0.02,
+      "dropout": 0.0,
+      "wd": 0.0,
+      "schedule": "const",
+      "seed": 1337,
+      "tie": false,
+      "tag": "E5_bigger_batch"
+    }
+  },
+  {
+    "tag": "E6_golf_tied",
+    "n_params": 1105,
+    "val_bpc": 3.4687,
+    "gap_bpc": -0.2963,
+    "wall_seconds": 4.09,
+    "config": {
+      "ctx": 8,
+      "d": 8,
+      "hidden": 8,
+      "steps": 4000,
+      "batch": 128,
+      "lr": 0.01,
+      "dropout": 0.0,
+      "wd": 0.0,
+      "schedule": "const",
+      "seed": 1337,
+      "tie": true,
+      "tag": "E6_golf_tied"
+    }
+  },
+  {
+    "tag": "E7_golf_tied_reg",
+    "n_params": 1105,
+    "val_bpc": 11.3426,
+    "gap_bpc": 0.9134,
+    "wall_seconds": 4.19,
+    "config": {
+      "ctx": 8,
+      "d": 8,
+      "hidden": 8,
+      "steps": 4000,
+      "batch": 128,
+      "lr": 0.01,
+      "dropout": 0.1,
+      "wd": 0.0001,
+      "schedule": "const",
+      "seed": 1337,
+      "tie": true,
+      "tag": "E7_golf_tied_reg"
+    }
+  },
+  {
+    "tag": "E8_golf_mid",
+    "n_params": 5217,
+    "val_bpc": 10.5838,
+    "gap_bpc": 0.409,
+    "wall_seconds": 6.87,
+    "config": {
+      "ctx": 16,
+      "d": 16,
+      "hidden": 16,
+      "steps": 4000,
+      "batch": 128,
+      "lr": 0.01,
+      "dropout": 0.1,
+      "wd": 0.0001,
+      "schedule": "const",
+      "seed": 1337,
+      "tie": true,
+      "tag": "E8_golf_mid"
+    }
+  }
+]

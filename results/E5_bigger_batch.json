@@ -1,0 +1,192 @@
+{
+  "tag": "E5_bigger_batch",
+  "config": {
+    "ctx": 8,
+    "d": 8,
+    "hidden": 64,
+    "steps": 4000,
+    "batch": 256,
+    "lr": 0.02,
+    "dropout": 0.0,
+    "wd": 0.0,
+    "schedule": "const",
+    "seed": 1337,
+    "tie": false,
+    "tag": "E5_bigger_batch"
+  },
+  "n_params": 8905,
+  "vocab": 65,
+  "val_loss": 2.0775,
+  "val_bpc": 2.9972,
+  "train_bpc_eval": 3.1355,
+  "gap_bpc": -0.1383,
+  "wall_seconds": 12.61,
+  "steps_per_second": 317.33,
+  "curve": [
+    {
+      "step": 0,
+      "train_bpc": 6.038
+    },
+    {
+      "step": 100,
+      "train_bpc": 3.4279
+    },
+    {
+      "step": 200,
+      "train_bpc": 3.5599
+    },
+    {
+      "step": 300,
+      "train_bpc": 3.6864
+    },
+    {
+      "step": 400,
+      "train_bpc": 3.3977
+    },
+    {
+      "step": 500,
+      "train_bpc": 3.2214
+    },
+    {
+      "step": 600,
+      "train_bpc": 3.2886
+    },
+    {
+      "step": 700,
+      "train_bpc": 3.402
+    },
+    {
+      "step": 800,
+      "train_bpc": 3.0341
+    },
+    {
+      "step": 900,
+      "train_bpc": 3.1078
+    },
+    {
+      "step": 1000,
+      "train_bpc": 3.0312
+    },
+    {
+      "step": 1100,
+      "train_bpc": 3.3217
+    },
+    {
+      "step": 1200,
+      "train_bpc": 3.2083
+    },
+    {
+      "step": 1300,
+      "train_bpc": 3.0058
+    },
+    {
+      "step": 1400,
+      "train_bpc": 3.1306
+    },
+    {
+      "step": 1500,
+      "train_bpc": 2.9577
+    },
+    {
+      "step": 1600,
+      "train_bpc": 3.3428
+    },
+    {
+      "step": 1700,
+      "train_bpc": 2.9871
+    },
+    {
+      "step": 1800,
+      "train_bpc": 2.924
+    },
+    {
+      "step": 1900,
+      "train_bpc": 2.9937
+    },
+    {
+      "step": 2000,
+      "train_bpc": 2.9713
+    },
+    {
+      "step": 2100,
+      "train_bpc": 3.1335
+    },
+    {
+      "step": 2200,
+      "train_bpc": 3.1654
+    },
+    {
+      "step": 2300,
+      "train_bpc": 3.1805
+    },
+    {
+      "step": 2400,
+      "train_bpc": 3.0763
+    },
+    {
+      "step": 2500,
+      "train_bpc": 2.9025
+    },
+    {
+      "step": 2600,
+      "train_bpc": 2.8015
+    },
+    {
+      "step": 2700,
+      "train_bpc": 3.0313
+    },
+    {
+      "step": 2800,
+      "train_bpc": 3.096
+    },
+    {
+      "step": 2900,
+      "train_bpc": 2.7373
+    },
+    {
+      "step": 3000,
+      "train_bpc": 2.6947
+    },
+    {
+      "step": 3100,
+      "train_bpc": 2.9795
+    },
+    {
+      "step": 3200,
+      "train_bpc": 2.8484
+    },
+    {
+      "step": 3300,
+      "train_bpc": 2.8209
+    },
+    {
+      "step": 3400,
+      "train_bpc": 2.8894
+    },
+    {
+      "step": 3500,
+      "train_bpc": 3.012
+    },
+    {
+      "step": 3600,
+      "train_bpc": 3.0477
+    },
+    {
+      "step": 3700,
+      "train_bpc": 3.2641
+    },
+    {
+      "step": 3800,
+      "train_bpc": 2.8217
+    },
+    {
+      "step": 3900,
+      "train_bpc": 2.8741
+    },
+    {
+      "step": 3999,
+      "train_bpc": 3.0033
+    }
+  ],
+  "command": "python src/train.py --ctx 8 --d 8 --hidden 64 --steps 4000 --batch 256 --lr 0.02 --dropout 0.0 --wd 0.0 --schedule const --seed 1337 --tie False --tag E5_bigger_batch"
+}
